@@ -1,0 +1,6 @@
+{
+  "name": "Sanchay — INR Wishlist & Daily Savings",
+  "description": "Phone-first Indian Rupee wishlist and daily savings tracker with smart missed-day recovery, live savings calculator, and 7-day streak tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
